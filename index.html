@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GTG Perfumes</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+  <div class="header-content">
+    <h2>GTG</h2>
+    <nav class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+  </div>
+</header>
+
+<!-- PRODUCT SECTION -->
+<section class="product">
+ <h1 class="page-title">GTG PERFUMES</h1>
+
+<div class="container product-grid">
+
+
+    <!-- LEFT IMAGE GALLERY -->
+  <div class="gallery">
+  <img id="mainImage" src="assets/images/product1.png">
+
+  <div class="thumbnails">
+    <img src="assets/images/product1.png" onclick="setImage(0)">
+    <img src="assets/images/product2.png" onclick="setImage(1)">
+    <img src="assets/images/product3.png" onclick="setImage(2)">
+  </div>
+</div>
+
+
+    <!-- RIGHT DETAILS -->
+    <div class="product-info">
+      <h2>GTG Perfumes</h2>
+
+      <h4>Choose a Fragrance</h4>
+      <label><input type="radio" name="fragrance" value="fresh" checked> Fresh</label>
+      <label><input type="radio" name="fragrance" value="woody"> Woody</label>
+      <label><input type="radio" name="fragrance" value="floral"> Floral</label>
+
+      <h4>Select Purchase Type</h4>
+      <label><input type="radio" name="purchase" value="single" checked> Single Subscription</label>
+      <label><input type="radio" name="purchase" value="double"> Double Subscription</label>
+      <label><input type="radio" name="purchase" value="onetime"> One Time</label>
+
+      <div id="subscriptionBox"></div>
+
+    <button class="btn" id="addToCart">Add to Cart</button>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="stat">
+    <h2 class="counter" data-target="84">0</h2>
+    <p>Customer Satisfaction</p>
+  </div>
+  <div class="stat">
+    <h2 class="counter" data-target="78">0</h2>
+    <p>Repeat Buyers</p>
+  </div>
+  <div class="stat">
+    <h2 class="counter" data-target="95">0</h2>
+    <p>Premium Quality</p>
+  </div>
+</section>
+
+<!-- TABLE -->
+<section class="comparison">
+  <h2>How We Compare</h2>
+  <table>
+    <tr>
+      <th>Feature</th>
+      <th>GTG</th>
+      <th>Others</th>
+    </tr>
+    <tr>
+      <td>Longevity</td>
+      <td>✔</td>
+      <td>✖</td>
+    </tr>
+    <tr>
+      <td>Premium Ingredients</td>
+      <td>✔</td>
+      <td>✖</td>
+    </tr>
+    <tr>
+      <td>Free Shipping</td>
+      <td>✔</td>
+      <td>✖</td>
+    </tr>
+  </table>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
